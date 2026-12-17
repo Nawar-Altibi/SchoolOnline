@@ -1,0 +1,21 @@
+studentId,name,email,gpa
+CSV001,CsvStudent 1,csv1@school.com,0.5
+CSV002,CsvStudent 2,csv2@school.com,1.0
+CSV003,CsvStudent 3,csv3@school.com,1.5
+CSV004,CsvStudent 4,csv4@school.com,2.0
+CSV005,CsvStudent 5,csv5@school.com,2.5
+CSV006,CsvStudent 6,csv6@school.com,3.0
+CSV007,CsvStudent 7,csv7@school.com,3.5
+CSV008,CsvStudent 8,csv8@school.com,4.0
+CSV009,CsvStudent 9,csv9@school.com,0.0
+CSV010,CsvStudent 10,csv10@school.com,0.5
+CSV011,CsvStudent 11,csv11@school.com,1.0
+CSV012,CsvStudent 12,csv12@school.com,1.5
+CSV013,CsvStudent 13,csv13@school.com,2.0
+CSV014,CsvStudent 14,csv14@school.com,2.5
+CSV015,CsvStudent 15,csv15@school.com,3.0
+CSV016,CsvStudent 16,csv16@school.com,3.5
+CSV017,CsvStudent 17,csv17@school.com,4.0
+CSV018,CsvStudent 18,csv18@school.com,0.0
+CSV019,CsvStudent 19,csv19@school.com,0.5
+CSV020,CsvStudent 20,csv20@school.com,1.0
